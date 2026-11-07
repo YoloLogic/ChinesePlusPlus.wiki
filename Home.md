@@ -1,6 +1,6 @@
-<p align="center">
-  <img src="banner.svg" width="100%" alt="中文大战代码 · Chinese++">
-</p>
+> ### 🀄 中文大战代码 · Chinese++
+>
+> 不是创新的汉语编程，却是最强的汉语编程。
 
 | [🏠 首页](Home) | [🚀 快速开始](快速开始) | [📖 关键字与预处理](关键字与预处理指令) | [📦 中文标准库](中文标准库) | [🔧 排查](常见错误与排查) | [🧭 设计边界](设计边界与已知问题) |
 |:---:|:---:|:---:|:---:|:---:|:---:|
@@ -31,15 +31,15 @@
 <table>
 <tr>
 <td align="center" width="33%">
-  <a href="https://github.com/YoloLogic/CDZC/releases"><img src="icons/下载.svg" width="64"><br><b>0.1 安装包发布</b></a><br>
-  <a href="icons/安装.svg"> </a><sub>编辑器 + 引擎 + 四门工具链</sub>
+  <a href="https://github.com/YoloLogic/CDZC/releases">⬇️<br><b>0.1 安装包发布</b></a><br>
+  <sub>编辑器 + 引擎 + 四门工具链</sub>
 </td>
 <td align="center" width="33%">
-  <a href="中文标准库"><img src="icons/引擎.svg" width="64"><br><b>引擎内自带 ChinesePython</b></a><br>
+  <a href="中文标准库">🎮<br><b>引擎内自带 ChinesePython</b></a><br>
   <sub><code>python314.dll</code> + <code>Lib</code> 走磁盘</sub>
 </td>
 <td align="center" width="33%">
-  <a href="Home"><img src="icons/仓库.svg" width="64"><br><b>文档 6 页上线</b></a><br>
+  <a href="Home">🏛️<br><b>文档 6 页上线</b></a><br>
   <sub>快速开始 → 关键字 → 标准库 → 排查 → 边界</sub>
 </td>
 </tr>
@@ -53,19 +53,19 @@
 
 | | | | | | |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| <a href="关键字与预处理指令"><img src="icons/关键.svg" width="60"><br><b>关键字</b></a><br><sub>99 个</sub> | <a href="关键字与预处理指令"><img src="icons/编译.svg" width="60"><br><b>预处理</b></a><br><sub>22 条</sub> | <a href="中文标准库"><img src="icons/标准库.svg" width="60"><br><b>标准库</b></a><br><sub>119 头</sub> | <a href="设计边界与已知问题"><img src="icons/诊断.svg" width="60"><br><b>中文诊断</b></a><br><sub>7300+ 条</sub> | <a href="快速开始"><img src="icons/自检.svg" width="60"><br><b>自检</b></a><br><sub>29 项</sub> | <a href="常见错误与排查"><img src="icons/报错.svg" width="60"><br><b>报错排查</b></a><br><sub>8 类</sub> |
+| <a href="关键字与预处理指令">🔤<br><b>关键字</b></a><br><sub>99 个</sub> | <a href="关键字与预处理指令">⚙️<br><b>预处理</b></a><br><sub>22 条</sub> | <a href="中文标准库">📦<br><b>标准库</b></a><br><sub>119 头</sub> | <a href="设计边界与已知问题">🩺<br><b>中文诊断</b></a><br><sub>7300+ 条</sub> | <a href="快速开始">✅<br><b>自检</b></a><br><sub>29 项</sub> | <a href="常见错误与排查">🚨<br><b>报错排查</b></a><br><sub>8 类</sub> |
 
 ### 工具
 
 | | | | | | |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| <a href="快速开始"><img src="icons/安装.svg" width="60"><br><b>安装</b></a><br><sub>两种方式</sub> | <a href="中文标准库"><img src="icons/编译.svg" width="60"><br><b>cfg 机制</b></a><br><sub>免 -I</sub> | <a href="快速开始"><img src="icons/编辑器.svg" width="60"><br><b>编辑器</b></a><br><sub>clangd</sub> | <a href="https://github.com/YoloLogic/CDZC/releases"><img src="icons/引擎.svg" width="60"><br><b>游戏引擎</b></a><br><sub>魔改 Godot</sub> | <a href="https://github.com/YoloLogic/CDZC/releases"><img src="icons/下载.svg" width="60"><br><b>下载</b></a><br><sub>Release</sub> | <a href="https://github.com/YoloLogic/ChinesePlusPlus"><img src="icons/仓库.svg" width="60"><br><b>源码</b></a><br><sub>GitHub</sub> |
+| <a href="快速开始">💾<br><b>安装</b></a><br><sub>两种方式</sub> | <a href="中文标准库">⚙️<br><b>cfg 机制</b></a><br><sub>免 -I</sub> | <a href="快速开始">🖥️<br><b>编辑器</b></a><br><sub>clangd</sub> | <a href="https://github.com/YoloLogic/CDZC/releases">🎮<br><b>游戏引擎</b></a><br><sub>魔改 Godot</sub> | <a href="https://github.com/YoloLogic/CDZC/releases">⬇️<br><b>下载</b></a><br><sub>Release</sub> | <a href="https://github.com/YoloLogic/ChinesePlusPlus">🏛️<br><b>源码</b></a><br><sub>GitHub</sub> |
 
 ### 文档
 
 | | | | | | |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| <a href="Home"><img src="icons/仓库.svg" width="60"><br><b>首页</b></a> | <a href="快速开始"><img src="icons/安装.svg" width="60"><br><b>快速开始</b></a> | <a href="关键字与预处理指令"><img src="icons/关键.svg" width="60"><br><b>关键字</b></a> | <a href="中文标准库"><img src="icons/标准库.svg" width="60"><br><b>标准库</b></a> | <a href="常见错误与排查"><img src="icons/报错.svg" width="60"><br><b>排查</b></a> | <a href="设计边界与已知问题"><img src="icons/边界.svg" width="60"><br><b>设计边界</b></a> |
+| <a href="Home">🏛️<br><b>首页</b></a> | <a href="快速开始">💾<br><b>快速开始</b></a> | <a href="关键字与预处理指令">🔤<br><b>关键字</b></a> | <a href="中文标准库">📦<br><b>标准库</b></a> | <a href="常见错误与排查">🚨<br><b>排查</b></a> | <a href="设计边界与已知问题">🧭<br><b>设计边界</b></a> |
 
 ---
 

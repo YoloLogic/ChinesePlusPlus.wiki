@@ -1,6 +1,6 @@
-<p align="center">
-  <img src="图标.svg" width="72" alt="Chinese++">
-</p>
+> ### 🀄 中文大战代码 · Chinese++
+>
+> 不是创新的汉语编程，却是最强的汉语编程。
 
 <p align="center">
   <b>Chinese++</b><br>
