@@ -1,27 +1,73 @@
 <p align="center">
-  <img src="图标.svg" width="112" alt="中文大战代码">
+  <img src="banner.svg" width="100%" alt="中文大战代码 · Chinese++">
 </p>
 
-<h1 align="center">Chinese++</h1>
-<p align="center"><b>汉语 C/C++ 编译器</b><br>
-<sub>不是创新的汉语编程，却是最强的汉语编程。</sub></p>
+<p align="center"><b>欢迎来到 Chinese++ 中文文档</b></p>
+
+<p align="center"><sub>
+本页是 <b>Chinese++</b>（汉语 C/C++ 编译器）的官方文档，与「中文大战代码」产品线同源。<br>
+本项目是独立项目，与 Standard C++ Foundation / CppCon 无隶属或背书关系。
+</sub></p>
+
+---
 
 <p align="center">
-  <img src="https://img.shields.io/badge/C%2B%2B-20-blue?style=flat-square" alt="C++20">
-  <img src="https://img.shields.io/badge/Windows-x64-0078D6?style=flat-square" alt="Windows x64">
-  <img src="https://img.shields.io/badge/keywords-99-critical?style=flat-square" alt="99 keywords">
-  <img src="https://img.shields.io/badge/preprocessor-22-critical?style=flat-square" alt="22 directives">
-  <img src="https://img.shields.io/badge/zh--headers-119-success?style=flat-square" alt="119 headers">
-  <img src="https://img.shields.io/badge/self--test-29%2F29-brightgreen?style=flat-square" alt="29/29">
-  <img src="https://img.shields.io/badge/ABI-MSVC%20compatible-purple?style=flat-square" alt="MSVC ABI">
+<b>不 是 创 新 的 汉 语 编 程 ， 却 是 最 强 的 汉 语 编 程</b><br>
+<sub>NOT A NOVEL IDEA IN CHINESE PROGRAMMING — BUT THE STRONGEST</sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/YoloLogic/CDZC/releases"><img src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-%E5%AE%89%E8%A3%85%E5%8C%85-C81E22?style=for-the-badge" alt="下载安装包"></a>
+  <a href="https://github.com/YoloLogic/ChinesePlusPlus"><img src="https://img.shields.io/badge/%E6%BA%90%E7%A0%81-ChinesePlusPlus-1a1a1e?style=for-the-badge" alt="源码"></a>
+  <a href="快速开始"><img src="https://img.shields.io/badge/%E5%85%A5%E9%97%A8-3%20%E5%88%86%E9%92%9F-2ea44f?style=for-the-badge" alt="入门"></a>
 </p>
 
 ---
 
-## 这是什么
+## 🔔 最近更新
 
-**Clang/LLVM 的 fork**，把中文关键字做成**第一公民**，同时**英文照旧可用** —— 两者完全等价，
-共用同一套 C++ 生态（标准库、第三方库、调试器、clangd 全部照旧）。
+<table>
+<tr>
+<td align="center" width="33%">
+  <a href="https://github.com/YoloLogic/CDZC/releases"><img src="icons/下载.svg" width="64"><br><b>0.1 安装包发布</b></a><br>
+  <a href="icons/安装.svg"> </a><sub>编辑器 + 引擎 + 四门工具链</sub>
+</td>
+<td align="center" width="33%">
+  <a href="中文标准库"><img src="icons/引擎.svg" width="64"><br><b>引擎内自带 ChinesePython</b></a><br>
+  <sub><code>python314.dll</code> + <code>Lib</code> 走磁盘</sub>
+</td>
+<td align="center" width="33%">
+  <a href="Home"><img src="icons/仓库.svg" width="64"><br><b>文档 6 页上线</b></a><br>
+  <sub>快速开始 → 关键字 → 标准库 → 排查 → 边界</sub>
+</td>
+</tr>
+</table>
+
+---
+
+## 🧭 导航
+
+### 语言
+
+| | | | | | |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| <a href="关键字与预处理指令"><img src="icons/关键.svg" width="60"><br><b>关键字</b></a><br><sub>99 个</sub> | <a href="关键字与预处理指令"><img src="icons/编译.svg" width="60"><br><b>预处理</b></a><br><sub>22 条</sub> | <a href="中文标准库"><img src="icons/标准库.svg" width="60"><br><b>标准库</b></a><br><sub>119 头</sub> | <a href="设计边界与已知问题"><img src="icons/诊断.svg" width="60"><br><b>中文诊断</b></a><br><sub>7300+ 条</sub> | <a href="快速开始"><img src="icons/自检.svg" width="60"><br><b>自检</b></a><br><sub>29 项</sub> | <a href="常见错误与排查"><img src="icons/报错.svg" width="60"><br><b>报错排查</b></a><br><sub>8 类</sub> |
+
+### 工具
+
+| | | | | | |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| <a href="快速开始"><img src="icons/安装.svg" width="60"><br><b>安装</b></a><br><sub>两种方式</sub> | <a href="中文标准库"><img src="icons/编译.svg" width="60"><br><b>cfg 机制</b></a><br><sub>免 -I</sub> | <a href="快速开始"><img src="icons/编辑器.svg" width="60"><br><b>编辑器</b></a><br><sub>clangd</sub> | <a href="https://github.com/YoloLogic/CDZC/releases"><img src="icons/引擎.svg" width="60"><br><b>游戏引擎</b></a><br><sub>魔改 Godot</sub> | <a href="https://github.com/YoloLogic/CDZC/releases"><img src="icons/下载.svg" width="60"><br><b>下载</b></a><br><sub>Release</sub> | <a href="https://github.com/YoloLogic/ChinesePlusPlus"><img src="icons/仓库.svg" width="60"><br><b>源码</b></a><br><sub>GitHub</sub> |
+
+### 文档
+
+| | | | | | |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| <a href="Home"><img src="icons/仓库.svg" width="60"><br><b>首页</b></a> | <a href="快速开始"><img src="icons/安装.svg" width="60"><br><b>快速开始</b></a> | <a href="关键字与预处理指令"><img src="icons/关键.svg" width="60"><br><b>关键字</b></a> | <a href="中文标准库"><img src="icons/标准库.svg" width="60"><br><b>标准库</b></a> | <a href="常见错误与排查"><img src="icons/报错.svg" width="60"><br><b>排查</b></a> | <a href="设计边界与已知问题"><img src="icons/边界.svg" width="60"><br><b>设计边界</b></a> |
+
+---
+
+## ⚡ 三十秒看它能写什么
 
 ```cpp
 #包含 <C标准输入输出>
@@ -44,94 +90,53 @@
 前 10 项：0 1 1 ...
 ```
 
-## 它长什么样
+---
 
-```text
-┌──────────────────────────────────────────────────────────┐
-│  你的源码   #包含 <向量>   整数 主函数()                  │
-└───────────────────────────┬──────────────────────────────┘
-                            │
-                 ┌──────────▼──────────┐
-                 │  chinese++.exe      │  ← Clang 驱动（g++ 模式）
-                 │  ├─ 中文关键字词法   │
-                 │  ├─ 中文诊断 7300+ 条│
-                 │  └─ bin\<驱动>.cfg  │  ← 中文头搜索路径（绝对路径）
-                 └──────────┬──────────┘
-                            │
-        ┌───────────────────┼───────────────────┐
-        ▼                   ▼                   ▼
-  ┌───────────┐      ┌────────────┐     ┌──────────────┐
-  │ zhstdlib\ │      │ MSVC STL   │     │ Windows SDK  │
-  │ 119 个中文头│     │ + UCRT     │     │ （本机提供）  │
-  └───────────┘      └────────────┘     └──────────────┘
-                            │
-                 ┌──────────▼──────────┐
-                 │  MSVC ABI 兼容的 exe │
-                 └─────────────────────┘
-```
-
-## 三分钟上手
-
-| 步骤 | 做什么 |
-|---|---|
-| 1️⃣ | [快速开始](快速开始) —— 装好、写第一个程序、按 <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> 跑起来 |
-| 2️⃣ | [关键字与预处理指令](关键字与预处理指令) —— 99 个关键字、22 条预处理指令怎么用 |
-| 3️⃣ | 卡住了 → [常见错误与排查](常见错误与排查) —— 9 条报错对照表 + 一条命令自检 |
-
-## 三条最容易踩的线
+## 📌 三条最容易踩的线
 
 > [!WARNING]
 > **`main` 必须返回 `整数`**
 > ```cpp
-> 整数 主函数() { 返回 0; }   // ✅ C++
+> 整数 主函数() { 返回 0; }   // ✅
 > 空型 主函数() { }           // ❌ 'main' 必须返回（关键字） 整数
 > ```
 
 > [!WARNING]
-> **中文关键字不能当标识符** —— `大小` 是 `sizeof` 的关键字
+> **中文关键字不能当标识符** —— `大小` 是 `sizeof`
 > ```cpp
 > 整数 大小() { 返回 1; }   // ❌ （关键字） 大小 不能用作标识符
-> 整数 尺寸() { 返回 1; }   // ✅ 换个词
+> 整数 尺寸() { 返回 1; }   // ✅
 > ```
 
 > [!IMPORTANT]
-> **写 C 要显式切模式**（`chinese++` 默认是 C++ 模式）
-> ```powershell
-> chinese++ -x c -std=c17 你好.c -o 你好.exe
-> ```
-
-## 更多
-
-<details>
-<summary><b>🇨🇳 中文标准库 · 中文诊断 · 与 MSVC 的关系</b></summary>
-
-| 能力 | 状态 |
-|---|---|
-| 中文关键字（词法/语法层） | ✅ 99 个 |
-| 中文预处理指令 | ✅ 22 条，可与英文随意混用 |
-| 中文诊断正文 | ✅ 7300+ 条（`error: 找不到文件（名字） '向量'`） |
-| 中文标准库 | ✅ `zhstdlib\` 119 个头，`标准::` 命名空间 |
-| clangd 同步 | ✅ 同一套关键字表，IDE 里不标红 |
-| MSVC 二进制兼容 | ✅ 既有库照常链接 |
-| 自检 | ✅ `verify.ps1` 29 项 |
-
-</details>
-
-<details>
-<summary><b>⚖️ 许可与独立性</b></summary>
-
-- 原创部分：**自定义条款**（源码公开 + 禁止重新发布），见仓库 `LICENSE-SCOPE.md`；
-- 与 **Standard C++ Foundation / CppCon** 无隶属或背书关系；
-- **不使用** C++ 官方徽标的修改版或衍生版；主图标自绘（红底「中」字）。
-
-</details>
+> **写 C 要显式切模式**：`chinese++ -x c -std=c17 你好.c -o 你好.exe`
 
 ---
 
-<p align="center">
-  <a href="快速开始">快速开始</a> ·
-  <a href="关键字与预处理指令">关键字</a> ·
-  <a href="中文标准库">标准库</a> ·
-  <a href="常见错误与排查">排查</a> ·
-  <a href="设计边界与已知问题">边界</a>
-</p>
+<details>
+<summary><b>🗂️ 更多（产品线 / 许可 / 复核方式）</b></summary>
+
+### 产品线
+
+| 产品 | 说明 |
+|---|---|
+| [中文大战代码 · CDZC](https://github.com/YoloLogic/CDZC) | 代码编辑器 + 游戏引擎 + 四门工具链的整合发行版 |
+| [Chinese++](https://github.com/YoloLogic/ChinesePlusPlus) | 汉语 C/C++ 编译器（本页） |
+| [ChinesePython](https://github.com/YoloLogic/ChinesePython) | 汉语 Python |
+| [ChineseJava](https://github.com/YoloLogic/ChineseJava) | 汉语 Java（只汉化关键字与诊断） |
+| [ChineseTypeScript](https://github.com/YoloLogic/ChineseTypeScript) | 汉语 TypeScript |
+| [LinuxChinesePlusPlus](https://github.com/YoloLogic/LinuxChinesePlusPlus) | Linux 版工具链 |
+
+### 许可
+
+- 原创部分：**自定义条款**（源码公开 + 禁止重新发布），见仓库 `LICENSE-SCOPE.md`；
+- 不使用 C++ 官方徽标的**修改版或衍生版**；主图标自绘（红底「中」字）。
+
+### 复核
+
+```powershell
+pwsh -File <包根>\verify.ps1        # 29 passed, 0 failed
+chinese++ -x c++ -E -v -            # 应看到 5 条 zhstdlib 路径
+```
+
+</details>
